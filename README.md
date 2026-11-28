@@ -29,11 +29,11 @@ At the top of `site.js`:
 - `SUPPORT_EMAIL`: currently the placeholder `support@visionwrit.com`
 - `PLAY_STORE_URL`: the Google Play listing once the app is published
 
-In the footer (in `site.js`): change "A Leonem Group LLC company" to "Visionwrit LLC" once the LLC is formed.
+The footer (in `site.js`) reads "© 2026 Visionwrit LLC".
 
 ## After changing styles.css or site.js
 
-Each page loads them as `styles.css?v=20261031h` and `site.js?v=20261031h`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
+Each page loads them as `styles.css?v=20261128b` and `site.js?v=20261128b`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
 
 ## Waitlist pop-up (Kit)
 

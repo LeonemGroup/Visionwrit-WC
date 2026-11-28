@@ -26,7 +26,7 @@ const LOGO = '<img src="img/mark.png" alt="" width="17" height="34">Visionwrit';
     '<div class="container foot"><div><a class="logo" href="/">' + LOGO + '</a><p>Write the vision. Make it plain. Read it daily.</p></div>' +
     '<div><h4>Support</h4><ul><li><a href="/help">Help Center</a></li><li><a href="/faq">FAQ</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>' +
     '<div><h4>Visionwrit</h4><ul><li><a class="waitlist" data-formkit-toggle="b8080553c5" href="https://visionwrit.kit.com/b8080553c5">Join the waitlist</a></li><li><a href="/#plus">Visionwrit Plus</a></li><li><a href="/feature-requests">Roadmap</a></li></ul></div></div>' +
-    '<div class="container legal"><span>© 2026 Visionwrit · A Leonem Group LLC company</span><span><a href="/privacy">Privacy Policy</a> · <a href="/privacy#terms">Terms of Use</a></span></div>';
+    '<div class="container legal"><span>© 2026 Visionwrit LLC</span><span><a href="/privacy">Privacy Policy</a> · <a href="/privacy#terms">Terms of Use</a></span></div>';
   document.body.append(footer);
   document.querySelectorAll(".play").forEach(a => a.href = PLAY_STORE_URL);
 })();
