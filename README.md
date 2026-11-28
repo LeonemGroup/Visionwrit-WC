@@ -45,9 +45,10 @@ The waitlist pop-up is a Kit form (`b8080553c5`, account visionwrit.kit.com). It
 
 The site uses Google Tag Manager container `GTM-M64R28VP`. Google Analytics and any other tracking tags are set up inside Tag Manager (tagmanager.google.com), not in these files.
 
-- Each main page (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, and `404.html`) has the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`.
+- Every page a visitor can land on (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, `404.html`, `home.html`, and `productroadmap.html`) has the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`.
 - Any new page needs both pieces, copied exactly from an existing page.
-- `home.html` and `productroadmap.html` don't have it on purpose: they forward instantly, so the page the visitor lands on records the visit.
+- In `home.html` and `productroadmap.html` the GTM script must stay above the forwarding script, so the visit is recorded before the redirect.
+- Don't add it to `googlea0af5e018c589cec.html`: that's Google's ownership verification file and must stay unchanged.
 
 ## Search and AI visibility (SEO and GEO)
 
