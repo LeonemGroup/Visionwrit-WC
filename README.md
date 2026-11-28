@@ -41,6 +41,14 @@ The waitlist pop-up is a Kit form (`b8080553c5`, account visionwrit.kit.com). It
 - Buttons with `data-formkit-toggle="b8080553c5"` open the pop-up instantly: "Join the waitlist" in the header and footer, and "Notify me at launch" in the home page hero and closing banner. If the pop-up hasn't loaded, they open Kit's hosted signup page instead.
 - **At launch:** change those buttons back to "Get it on Google Play" and set `PLAY_STORE_URL` in `site.js`.
 
+## Google Tag Manager (analytics)
+
+The site uses Google Tag Manager container `GTM-M64R28VP`. Google Analytics and any other tracking tags are set up inside Tag Manager (tagmanager.google.com), not in these files.
+
+- Each main page (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, and `404.html`) has the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`.
+- Any new page needs both pieces, copied exactly from an existing page.
+- `home.html` and `productroadmap.html` don't have it on purpose: they forward instantly, so the page the visitor lands on records the visit.
+
 ## Search and AI visibility (SEO and GEO)
 
 Everything here is invisible to visitors but read by Google, Bing, ChatGPT, Claude, Perplexity and social apps. No hidden keyword text is used: Google treats that as spam.
