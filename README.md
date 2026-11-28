@@ -45,10 +45,12 @@ The waitlist pop-up is a Kit form (`b8080553c5`, account visionwrit.kit.com). It
 
 The site uses Google Tag Manager container `GTM-M64R28VP`. Google Analytics and any other tracking tags are set up inside Tag Manager (tagmanager.google.com), not in these files.
 
-- Every page a visitor can land on (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, `404.html`, `home.html`, and `productroadmap.html`) has the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`.
-- Any new page needs both pieces, copied exactly from an existing page.
-- In `home.html` and `productroadmap.html` the GTM script must stay above the forwarding script, so the visit is recorded before the redirect.
-- Don't add it to `googlea0af5e018c589cec.html`: that's Google's ownership verification file and must stay unchanged.
+Each visit is counted once, on the page the visitor actually sees:
+
+- The real pages (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, and `404.html`) have the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`. Any new page needs both, copied exactly from an existing page.
+- Just above the GTM script, a one-line script changes an address like `/help.html` to `/help` (and `/index.html` to `/`) before GTM reads it, so each page shows up under one address in reports. Keep it above GTM.
+- `home.html` and `productroadmap.html` must NOT have the GTM tag. They forward instantly, so tagging them would count the same visit twice. They pass along any `?utm_...` campaign tags, so the page they forward to still gets the credit.
+- Don't add anything to `googlea0af5e018c589cec.html`: it's Google's ownership verification file and must stay unchanged.
 
 ## Search and AI visibility (SEO and GEO)
 
