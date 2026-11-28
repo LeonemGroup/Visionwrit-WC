@@ -10,6 +10,8 @@ The public website for Visionwrit: home page, Help Center, FAQ, and Feature Requ
 | `help.html` | Help Center: topic cards and the contact form (visionwrit.com/help) |
 | `faq.html` | FAQ grouped by topic, with search (visionwrit.com/faq) |
 | `feature-requests.html` | Roadmap board and the feature request form (visionwrit.com/feature-requests) |
+| `privacy.html` | Privacy Policy and Terms of Use on one page (visionwrit.com/privacy; Terms start at /privacy#terms). This is the URL for Google Play Console and App Store Connect. |
+| `terms.html` | Forwards visionwrit.com/terms to /privacy#terms. No GTM tag, so visits aren't counted twice |
 | `styles.css` | All styling. Colors match the app's Morning light and Night sky themes (`Code/src/constants/theme.ts`) |
 | `site.js` | Shared header, footer and form handling |
 | `img/` | Pen logo, app icon and favicon (from `Business/02 Product Design/Brand`) |
@@ -31,7 +33,7 @@ In the footer (in `site.js`): change "A Leonem Group LLC company" to "Visionwrit
 
 ## After changing styles.css or site.js
 
-Each page loads them as `styles.css?v=20261031h` and `site.js?v=20261031h`. Change that date on all four pages whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
+Each page loads them as `styles.css?v=20261031h` and `site.js?v=20261031h`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
 
 ## Waitlist pop-up (Kit)
 
@@ -47,9 +49,9 @@ The site uses Google Tag Manager container `GTM-M64R28VP`. Google Analytics and 
 
 Each visit is counted once, on the page the visitor actually sees:
 
-- The real pages (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, and `404.html`) have the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`. Any new page needs both, copied exactly from an existing page.
+- The real pages (`index.html`, `help.html`, `faq.html`, `feature-requests.html`, `privacy.html`, and `404.html`) have the GTM script right after `<meta charset="utf-8">` in `<head>`, and the GTM `<noscript>` iframe right after `<body>`. Any new page needs both, copied exactly from an existing page.
 - Just above the GTM script, a one-line script changes an address like `/help.html` to `/help` (and `/index.html` to `/`) before GTM reads it, so each page shows up under one address in reports. Keep it above GTM.
-- `home.html` and `productroadmap.html` must NOT have the GTM tag. They forward instantly, so tagging them would count the same visit twice. They pass along any `?utm_...` campaign tags, so the page they forward to still gets the credit.
+- `home.html`, `productroadmap.html`, and `terms.html` must NOT have the GTM tag. They forward instantly, so tagging them would count the same visit twice. They pass along any `?utm_...` campaign tags, so the page they forward to still gets the credit.
 - Don't add anything to `googlea0af5e018c589cec.html`: it's Google's ownership verification file and must stay unchanged.
 
 ## Search and AI visibility (SEO and GEO)
@@ -99,3 +101,12 @@ The Help and Feature Request forms send directly to `SUPPORT_EMAIL` (support@vis
 - To hide the inbox address from the page source, FormSubmit's activation email offers a random alias. Replace the address in the `fetch` URL in `site.js` with that alias.
 
 Last updated October 31, 2026.
+
+## Privacy Policy and Terms: keep them true
+
+Google Play and Apple reject apps, and regulators act, when a privacy policy doesn't match what the app actually does. Update `privacy.html` (and its "Last updated" date) **before** any of these ship:
+- A new service that receives data: ads, crash reporting, in-app analytics, cloud backup or sync, accounts, or AI features
+- A new phone permission
+- A change to Plus prices, plans, or the free trial
+
+When you change it, also update the Data safety form (Play Console) and App Privacy labels (App Store Connect) to match.
