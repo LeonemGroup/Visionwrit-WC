@@ -267,6 +267,7 @@ details p{color:var(--text2);padding:0 44px 20px 0}
 
 /* Roadmap */
 .board{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.board.two{grid-template-columns:repeat(2,1fr)}
 .lane{background:var(--tint);border-radius:20px;padding:18px}
 .lane-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;padding:0 4px}
 .lane-head h3{font-size:1.1rem}
@@ -303,7 +304,7 @@ footer .logo{color:var(--cream)}
   .nav-links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
   .nav-links.open{display:flex}
   .nav .btn{display:none}
-  .method,.features,.cards,.board,.plans,.row{grid-template-columns:1fr}
+  .method,.features,.cards,.board,.board.two,.plans,.row{grid-template-columns:1fr}
   .phone.back{display:none}
   .phone.front{left:50%;right:auto;transform:translateX(-50%)}
   .foot{grid-template-columns:1fr}

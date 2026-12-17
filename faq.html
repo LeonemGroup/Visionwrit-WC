@@ -110,7 +110,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "name": "What is an \"ask\"?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "An ask is one thing you're hoping for, written plainly. For example, instead of \"a better job,\" you might write \"A full-time remote job I love, paying $85,000 a year, by June 2027.\" Each ask can have a photo, a short title for your board, and tags."
+      "text": "An ask is one thing you're hoping for, written plainly. For example, instead of \"a better job,\" you might write \"A full-time remote job I love, paying $85,000 a year, by June 2027.\" Each ask can have a photo, a short title for your board, and as many tags as fit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an ask have more than one tag?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. When you write or edit an ask, tap every tag that fits. Filtering by any of them shows the ask."
      }
     },
     {
@@ -118,7 +126,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "name": "Do I need an account?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. You can start writing right away, and everything works without internet. After your third ask, Visionwrit offers an optional account so you can back up your asks."
+      "text": "No. You can start writing right away, with no sign-up, and everything works without internet. Your asks stay on your phone."
      }
     },
     {
@@ -155,6 +163,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     },
     {
      "@type": "Question",
+     "name": "What is the midday boost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An encouraging quote sent at a surprise time between 11 AM and 3 PM each day, to help you keep at it. It's on when you allow notifications, and you can turn it off in Settings, under Reading reminders."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What is Today's word?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -187,6 +203,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     },
     {
      "@type": "Question",
+     "name": "Can I swipe through the slideshow?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The slideshow plays on its own, and you can swipe left for the next ask or right for the one before. Tap to pause."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What shows on my board if an ask has no photo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A gold icon for its tag, like a house for Home or money for Finances. Asks with your own tags, or no tag, show the Visionwrit pen. You can add your own photo anytime with Edit."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What does \"Share my count\" share?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -195,10 +227,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     },
     {
      "@type": "Question",
+     "name": "Can I change the colors or the quote on my shared board?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With Visionwrit Plus, yes. When you share your board, choose a background color and replace \"Write the vision. Make it plain.\" with a quote that speaks to you."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What's the difference between Free and Plus?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Free includes up to 20 asks, one reading reminder, Today's word, the vision board, and a look back every 12 months. Plus adds unlimited asks, morning and evening reminders, sharing without the Visionwrit footer, and a look back every 6 months. Cloud backup and premium board themes are coming to Plus soon."
+      "text": "Free includes up to 20 asks, one reading reminder, the midday boost, Today's word, the vision board, and a look back every 12 months. Plus adds unlimited asks, morning and evening reminders, board colors and your own quote on shared boards, sharing without the Visionwrit footer, and a look back every 6 months."
      }
     },
     {
@@ -278,7 +318,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "name": "I can't add a photo to an ask.",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Visionwrit needs permission to use your photos or camera. Go to your phone's Settings, then Apps, then Visionwrit, then Permissions, and allow Photos and Camera."
+      "text": "Choosing a photo uses your phone's own photo picker, so no permission is needed. If taking a new picture doesn't work, go to your phone's Settings, then Apps, then Visionwrit, then Permissions, and allow Camera."
      }
     },
     {
@@ -286,7 +326,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "name": "How do I move my asks to a new phone?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your asks live on your phone. Before switching, use Export my asks (PDF) in Settings to keep a copy. Cloud backup and sync for Plus members is coming soon and will move them automatically."
+      "text": "Your asks live on your phone and aren't stored online, so they don't move to a new phone on their own. Before switching, use Export my asks (PDF) in Settings to keep a copy of every ask and photo."
      }
     }
    ]
@@ -315,7 +355,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- SEO:END -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261128b">
+<link rel="stylesheet" href="styles.css?v=20261217">
 </head>
 <body data-page="/faq">
 <!-- Google Tag Manager (noscript) -->
@@ -348,8 +388,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="faq-group" id="getting-started">
           <h2>Getting started</h2>
           <details><summary>What is Visionwrit?<span class="plus">+</span></summary><p>Visionwrit is a vision board and asks journal for your phone. You write down what you hope for as clear, specific asks with a photo, read them every morning and night, and look back to count what you've received. It's built on Habakkuk 2:2: write the vision, and make it plain.</p></details>
-          <details><summary>What is an "ask"?<span class="plus">+</span></summary><p>An ask is one thing you're hoping for, written plainly. For example, instead of "a better job," you might write "A full-time remote job I love, paying $85,000 a year, by June 2027." Each ask can have a photo, a short title for your board, and tags.</p></details>
-          <details><summary>Do I need an account?<span class="plus">+</span></summary><p>No. You can start writing right away, and everything works without internet. After your third ask, Visionwrit offers an optional account so you can back up your asks.</p></details>
+          <details><summary>What is an "ask"?<span class="plus">+</span></summary><p>An ask is one thing you're hoping for, written plainly. For example, instead of "a better job," you might write "A full-time remote job I love, paying $85,000 a year, by June 2027." Each ask can have a photo, a short title for your board, and as many tags as fit.</p></details>
+          <details><summary>Can an ask have more than one tag?<span class="plus">+</span></summary><p>Yes. When you write or edit an ask, tap every tag that fits. Filtering by any of them shows the ask.</p></details>
+          <details><summary>Do I need an account?<span class="plus">+</span></summary><p>No. You can start writing right away, with no sign-up, and everything works without internet. Your asks stay on your phone.</p></details>
           <details><summary>Is Visionwrit available on iPhone?<span class="plus">+</span></summary><p>Not yet. Visionwrit launches on Android in December 2026, and the iPhone version is planned for the App Store in spring 2027.</p></details>
           <details><summary>Do I have to be a person of faith to use it?<span class="plus">+</span></summary><p>No. Faith is part of Visionwrit's foundation, but it's never forced. Today's word mixes Bible verses with gratitude and wisdom quotes, and you can turn Scripture off in Settings.</p></details>
         </div>
@@ -358,6 +399,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2>Reading &amp; reminders</h2>
           <details><summary>How does reading mode work?<span class="plus">+</span></summary><p>Tap "Start reading" on the Home screen. Visionwrit shows your asks full screen, one at a time. Morning reading switches to evening reading in the afternoon to match the greeting.</p></details>
           <details><summary>How do I change my reminder times?<span class="plus">+</span></summary><p>In Settings, under Reading reminders, tap a time to change it. The free version includes one reminder (morning or evening). Plus includes both.</p></details>
+          <details><summary>What is the midday boost?<span class="plus">+</span></summary><p>An encouraging quote sent at a surprise time between 11 AM and 3 PM each day, to help you keep at it. It's on when you allow notifications, and you can turn it off in Settings, under Reading reminders.</p></details>
           <details><summary>What is Today's word?<span class="plus">+</span></summary><p>A short verse or quote on your Home screen each day. Bible verses come from the World English Bible, alongside public domain gratitude and wisdom quotes. Choose what you see in Settings, under Daily word.</p></details>
           <details><summary>Why does the app change color in the evening?<span class="plus">+</span></summary><p>Visionwrit uses Morning light from 6 AM to 6 PM and Night sky the rest of the time. To keep one look, go to Settings, then Appearance, and choose Always morning light or Always night sky.</p></details>
         </div>
@@ -366,12 +408,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2>Board &amp; sharing</h2>
           <details><summary>How do I make a phone wallpaper from my board?<span class="plus">+</span></summary><p>Open the Board tab and tap the download button. Choose the phone wallpaper size and up to 10 photos, then save or share the image.</p></details>
           <details><summary>Can I filter my board?<span class="plus">+</span></summary><p>Yes. Tap a tag at the top of the Board, Asks list, or reading mode to show only those asks.</p></details>
+          <details><summary>Can I swipe through the slideshow?<span class="plus">+</span></summary><p>Yes. The slideshow plays on its own, and you can swipe left for the next ask or right for the one before. Tap to pause.</p></details>
+          <details><summary>What shows on my board if an ask has no photo?<span class="plus">+</span></summary><p>A gold icon for its tag, like a house for Home or money for Finances. Asks with your own tags, or no tag, show the Visionwrit pen. You can add your own photo anytime with Edit.</p></details>
           <details><summary>What does "Share my count" share?<span class="plus">+</span></summary><p>Only your numbers, such as how many asks you've received. It never shares the asks themselves.</p></details>
+          <details><summary>Can I change the colors or the quote on my shared board?<span class="plus">+</span></summary><p>With Visionwrit Plus, yes. When you share your board, choose a background color and replace "Write the vision. Make it plain." with a quote that speaks to you.</p></details>
         </div>
 
         <div class="faq-group" id="plus">
           <h2>Visionwrit Plus</h2>
-          <details><summary>What's the difference between Free and Plus?<span class="plus">+</span></summary><p>Free includes up to 20 asks, one reading reminder, Today's word, the vision board, and a look back every 12 months. Plus adds unlimited asks, morning and evening reminders, sharing without the Visionwrit footer, and a look back every 6 months. Cloud backup and premium board themes are coming to Plus soon.</p></details>
+          <details><summary>What's the difference between Free and Plus?<span class="plus">+</span></summary><p>Free includes up to 20 asks, one reading reminder, the midday boost, Today's word, the vision board, and a look back every 12 months. Plus adds unlimited asks, morning and evening reminders, board colors and your own quote on shared boards, sharing without the Visionwrit footer, and a look back every 6 months.</p></details>
           <details><summary>How much does Plus cost?<span class="plus">+</span></summary><p>$19.99 a year with a 7-day free trial, $3.99 a month, or $49.99 once for lifetime access. Prices may vary by country and are shown in Google Play before you buy.</p></details>
           <details><summary>How do I cancel?<span class="plus">+</span></summary><p>Open the Play Store, tap your profile, then Payments &amp; subscriptions, then Subscriptions, and choose Visionwrit. Plus stays active until the end of the period you paid for.</p></details>
           <details><summary>What happens to my asks if Plus ends?<span class="plus">+</span></summary><p>Nothing is deleted. Every ask stays readable. You just can't add more than 20 until you renew.</p></details>
@@ -389,8 +434,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="faq-group" id="troubleshooting">
           <h2>Troubleshooting</h2>
           <details><summary>I'm not getting reminders.<span class="plus">+</span></summary><p>Check that notifications are allowed for Visionwrit in your phone's Settings, and that battery saver isn't restricting the app. Then open Visionwrit's Settings and confirm your reminder is turned on.</p></details>
-          <details><summary>I can't add a photo to an ask.<span class="plus">+</span></summary><p>Visionwrit needs permission to use your photos or camera. Go to your phone's Settings, then Apps, then Visionwrit, then Permissions, and allow Photos and Camera.</p></details>
-          <details><summary>How do I move my asks to a new phone?<span class="plus">+</span></summary><p>Your asks live on your phone. Before switching, use Export my asks (PDF) in Settings to keep a copy. Cloud backup and sync for Plus members is coming soon and will move them automatically.</p></details>
+          <details><summary>I can't add a photo to an ask.<span class="plus">+</span></summary><p>Choosing a photo uses your phone's own photo picker, so no permission is needed. If taking a new picture doesn't work, go to your phone's Settings, then Apps, then Visionwrit, then Permissions, and allow Camera.</p></details>
+          <details><summary>How do I move my asks to a new phone?<span class="plus">+</span></summary><p>Your asks live on your phone and aren't stored online, so they don't move to a new phone on their own. Before switching, use Export my asks (PDF) in Settings to keep a copy of every ask and photo.</p></details>
         </div>
 
         <p class="muted" id="faqEmpty" hidden>No questions match your search. <a href="/help#contact">Ask us directly.</a></p>
@@ -408,7 +453,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 </main>
-<script src="site.js?v=20261128b"></script>
+<script src="site.js?v=20261217"></script>
 <script>
 const items = [...document.querySelectorAll("#faqBody details")];
 const groups = [...document.querySelectorAll(".faq-group")];

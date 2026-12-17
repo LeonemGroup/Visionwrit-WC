@@ -9,7 +9,7 @@ The public website for Visionwrit: home page, Help Center, FAQ, and Feature Requ
 | `index.html` | Home (visionwrit.com): hero with the app's phone screens, the method, Make it plain, features, Free vs Plus |
 | `help.html` | Help Center: topic cards and the contact form (visionwrit.com/help) |
 | `faq.html` | FAQ grouped by topic, with search (visionwrit.com/faq) |
-| `feature-requests.html` | Roadmap board and the feature request form (visionwrit.com/feature-requests) |
+| `feature-requests.html` | What's new (recent updates, no future promises) and the feature request form (visionwrit.com/feature-requests) |
 | `privacy.html` | Privacy Policy and Terms of Use on one page (visionwrit.com/privacy; Terms start at /privacy#terms). This is the URL for Google Play Console and App Store Connect. |
 | `terms.html` | Forwards visionwrit.com/terms to /privacy#terms. No GTM tag, so visits aren't counted twice |
 | `styles.css` | All styling. Colors match the app's Morning light and Night sky themes (`Code/src/constants/theme.ts`) |
@@ -33,7 +33,7 @@ The footer (in `site.js`) reads "© 2026 Visionwrit LLC".
 
 ## After changing styles.css or site.js
 
-Each page loads them as `styles.css?v=20261128b` and `site.js?v=20261128b`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
+Each page loads them as `styles.css?v=20261217` and `site.js?v=20261217`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
 
 ## Waitlist pop-up (Kit)
 

@@ -15,4 +15,4 @@ Key facts:
 - [Home](https://visionwrit.com/): what Visionwrit is, how it works, the Make it plain meter, features, and Free vs Plus plans
 - [Help Center](https://visionwrit.com/help): help topics and the contact form
 - [FAQ](https://visionwrit.com/faq): answers about asks, reading and reminders, the vision board, Visionwrit Plus, privacy and troubleshooting
-- [Feature Requests and Roadmap](https://visionwrit.com/feature-requests): the product roadmap and a form to suggest features
+- [What's New and Feature Requests](https://visionwrit.com/feature-requests): recent updates and a form to suggest features
