@@ -33,7 +33,7 @@ The footer (in `site.js`) reads "© 2026 Visionwrit LLC".
 
 ## After changing styles.css or site.js
 
-Each page loads them as `styles.css?v=20261217` and `site.js?v=20261217`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
+Each page loads them as `styles.css?v=20261217b` and `site.js?v=20261217b`. Change that date on every page whenever either file changes, so visitors' browsers fetch the new version instead of a cached one.
 
 ## Waitlist pop-up (Kit)
 

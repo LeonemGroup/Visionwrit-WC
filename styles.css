@@ -193,6 +193,14 @@ section{padding:88px 0}
 .plan .soon{display:inline-block;vertical-align:2px;font-size:.72rem;font-weight:600;line-height:1.5;color:var(--accent-text);background:var(--tint);padding:1px 9px;border-radius:999px;margin-left:4px;white-space:nowrap}
 .badge{align-self:flex-start;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--gold);color:var(--on-gold)}
 .fine{font-size:.88rem;color:var(--text2)}
+.price-options{display:grid;gap:8px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.opt.best{border-color:var(--gold);background:var(--tint)}
+.opt-name{display:flex;flex-direction:column;gap:2px}
+.opt-name strong{font-size:1rem}
+.opt-name span{font-size:.85rem;color:var(--text2)}
+.opt-amt{font-family:var(--serif);font-size:1.5rem;line-height:1;white-space:nowrap}
+.opt-amt small{font-family:var(--sans);font-size:.85rem;color:var(--text2)}
 
 .promise{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;margin-top:32px;color:var(--text2);font-size:.95rem}
 .promise span{display:flex;align-items:center;gap:8px}
